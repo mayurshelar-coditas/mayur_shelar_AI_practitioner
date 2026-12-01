@@ -1,0 +1,17 @@
+# Example configuration. Copy to actiontrack.toml (git-ignored) and edit.
+# Only fake people and reserved addresses belong in this committed file (NFR-5).
+# The real file never holds secrets: Gmail authentication belongs to the connector.
+
+# Where the store lives. Default: ./actiontrack.db
+store_path = "actiontrack.db"
+
+# name = email. An empty string means "known person, no email yet".
+[roster]
+"Priya Nair" = "priya.nair@example.com"
+"Priya Shah" = "priya.shah@example.com"
+"Sam Okafor" = "sam.okafor@example.com"
+"Zed Example" = ""
+
+# phrase = full name. Used only where the phrase would otherwise be ambiguous.
+[aliases]
+"Priya" = "Priya Nair"

@@ -1,0 +1,15 @@
+[project]
+name = "actiontrack"
+version = "0.1.0"
+description = "Track action items from markdown meeting notes and draft follow-up emails (never sends)."
+requires-python = ">=3.12"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]
+addopts = "-ra -m 'not final'"
+markers = [
+    "slow: performance guards (NFR-7)",
+    "final: repo-wide checks that stay red until every module exists (run with -m final)",
+]
